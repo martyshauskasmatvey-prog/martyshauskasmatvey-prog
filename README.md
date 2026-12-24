@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # Hi, I'm Matvey
 
@@ -22,7 +22,7 @@ Building practical tools, AI-assisted workflows, real-time web apps, and develop
 
 ---
 
-### Featured Projects
+### Pinned Projects
 
 | Project | Description | Stack | CI |
 | --- | --- | --- | --- |
@@ -33,7 +33,11 @@ Building practical tools, AI-assisted workflows, real-time web apps, and develop
 | [**open-data-dashboard**](https://github.com/martyshauskasmatvey-prog/open-data-dashboard) | Open-data analytics dashboard using Open-Meteo API with trends, anomalies, and CSV export | Python · API · Analytics | ![CI](https://github.com/martyshauskasmatvey-prog/open-data-dashboard/actions/workflows/ci.yml/badge.svg) |
 | [**md-to-pdfa**](https://github.com/martyshauskasmatvey-prog/md-to-pdfa) | Convert Markdown docs with TOC, links, diagrams, and custom themes to PDF/A-2b | Python · Markdown · PDF/A | ![CI](https://github.com/martyshauskasmatvey-prog/md-to-pdfa/actions/workflows/ci.yml/badge.svg) |
 
-Also check out [**arhiv-graf**](https://github.com/martyshauskasmatvey-prog/arhiv-graf) (offline Markdown knowledge graph with search, timelines, HTML reports, and quizzes) and [**memory-trainer**](https://github.com/martyshauskasmatvey-prog/memory-trainer) (React Native / Expo memory trainer).
+### More Projects
+
+- [**arhiv-graf**](https://github.com/martyshauskasmatvey-prog/arhiv-graf) — offline Markdown knowledge graph with source search, timelines, HTML reports, and quizzes ![CI](https://github.com/martyshauskasmatvey-prog/arhiv-graf/actions/workflows/ci.yml/badge.svg)
+- [**memory-trainer**](https://github.com/martyshauskasmatvey-prog/memory-trainer) — React Native / Expo memory trainer with card-number and pair games plus progress stats ![CI](https://github.com/martyshauskasmatvey-prog/memory-trainer/actions/workflows/ci.yml/badge.svg)
+- [**mini-trainer**](https://github.com/martyshauskasmatvey-prog/mini-trainer) — interactive quiz on Python, digital hygiene, and networking (36 cards, 3 modes, zero dependencies) ![CI](https://github.com/martyshauskasmatvey-prog/mini-trainer/actions/workflows/ci.yml/badge.svg)
 
 ---
 
@@ -41,7 +45,7 @@ Also check out [**arhiv-graf**](https://github.com/martyshauskasmatvey-prog/arhi
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=martyshauskasmatvey-prog&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=martyshauskasmatvey-prog&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+[![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=martyshauskasmatvey-prog&theme=tokyonight)](https://github.com/martyshauskasmatvey-prog)
+[![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/top-used-language?username=martyshauskasmatvey-prog&theme=tokyonight)](https://github.com/martyshauskasmatvey-prog)
 
 </div>
